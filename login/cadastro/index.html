@@ -3,30 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-   
+    <link rel="stylesheet" href="../cadastro/style.css">
     <title>Cadastro</title>
 </head>
 
+<header>
+    <h1>Kallos</h1>
+    <nav>
+        <ul>
+            <li><a href="../login">Login/Cadastro</a></li>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../cultura">Cultura</a></li>
+            <li><a href="../turismo">Pontos Turísticos</a></li>
+            <li><a href="../culinaria">Culinária</a></li>
+            <li><a href="../economia">Economia</a></li>
+            <li><a href="../quiz">Quiz</a></li>
+        </ul>
+    </nav>
+</header>
+
 <body>
-    <h1>Bem Vindo!</h1>
-    <div>
+
+<h1 class="titulo">Bem-Vindo!</h1>
+
+<div class="form-container">
+
     <form class="form">
 
-        <label>Nome*</label>
-        <input type="nome"/>
+        <label>Primeiro Nome*</label>
+        <input type="text" />
 
         <label>Sobrenome*</label>
-        <input type="sobrenome"/>
+        <input type="text" />
 
         <label>E-mail*</label>
-        <input type="email"/>
+        <input type="email" />
 
-        <label>Senha</label>
-        <input type="senha"/>
+        <label>Senha*</label>
+        <input type="password" />
 
         <button class="botao_conta">CRIAR CONTA</button>
+
     </form>
+
 </div>
+
 </body>
 </html>

@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Raleway";
+}
+
+header {
+    width: 100%;
+    background: #c4ccd3;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+header a {
+    text-decoration: none;
+    color: black;
+    font-weight: normal;
+}
+
+nav a:hover {
+    color: #fff;  
+}
+
+img{
+    max-width: 100%;
+
+}
+
+main{
+    width: 100%;
+}
+
+.pagina{
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.athenas{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.foto{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.pergunta{
+    margin-top: 20px;
+}

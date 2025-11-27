@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Raleway";
+}
+
+header{
+    width: 100%;
+    background: #c4ccd3;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-weight: normal;
+}
+
+nav a:hover {
+    color:#ffff;  
+}
+
+header h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    padding: 40px;          
+    background-color: #f4eaea;
+}
+
+
+
+.bloco {
+    display: flex;
+    align-items: center;    
+    gap: 25px;              
+    max-width: 900px;
+    margin-bottom: 60px;
+}
+
+.bloco img {
+    width: 330px;          
+    height: auto;
+    border-radius: 15px;    
+}
+
+
+
+.bloco2 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 900px;
+    flex-direction: row-reverse;
+}
+
+.bloco2 img {
+    width: 330px;           
+    height: 330px;
+    object-fit: cover;      
+    border-radius: 12px;    
+}
+
+
+
+.bloco p, .bloco2 p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+  
+  
+  
+  

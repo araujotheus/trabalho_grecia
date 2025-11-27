@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f6eded;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    background: #c8d0d7;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: static;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #0039a6;
+    margin: 0;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: #0039a6;
+}
+
+.titulo {
+    font-size: 42px;
+    margin-top: 50px;
+    color: #0039a6;
+    font-weight: bold;
+    text-align: center;
+}
+
+.form-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.form {
+    width: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.form label {
+    font-size: 15px;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 22px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid #333;
+    outline: none;
+    font-size: 15px;
+}
+
+.botao_conta {
+    width: 150px;
+    height: 32px;
+    background-color: #0c2e8a;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    align-self: center;
+}
+
+.botao_conta:hover {
+    background-color: #0a256d;
+}
+
